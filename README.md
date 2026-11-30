@@ -1,4 +1,5 @@
-# OpenDEA Business Process Catalog
+# Enterprise Business Process Catalog
+*(OpenDEA: dea-catalog-business-processes)*
 
 ## Purpose
 
