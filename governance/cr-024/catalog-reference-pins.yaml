@@ -1,0 +1,29 @@
+schema_version: "1.0.0"
+catalogs:
+  urn:opendea:catalog:business-capabilities:
+    repository: technehub-labs/dea-catalog-business-capabilities
+    owner_confirmation:
+      status: confirmed
+      confirmed_by: emmanuel-a-otchere
+      confirmed_at: '2026-12-23'
+      evidence: https://github.com/technehub-labs/dea-catalog-business-capabilities/issues/130#issuecomment-7984780771
+    declaration:
+      records_glob: entities/v1-alpha/*/capabilities-capability-*.yaml
+      id_field: id
+      lifecycle_field: lifecycle_status
+      admission_field: null
+    pinned:
+      version: git-079b5a1a2b5cb9b02b9c6e203e1d500cf2243478
+      commit: 079b5a1a2b5cb9b02b9c6e203e1d500cf2243478
+      path: snapshots/business-capabilities-pinned
+    current:
+      version: git-079b5a1a2b5cb9b02b9c6e203e1d500cf2243478
+      commit: 079b5a1a2b5cb9b02b9c6e203e1d500cf2243478
+      path: snapshots/business-capabilities-current
+
+source_scan:
+  extensions: [".yaml", ".yml"]
+  exclude_paths: []
+  exclude_globs:
+    - "governance/cr-024/**"
+    - "fixtures/cr024-business-capabilities/**"
