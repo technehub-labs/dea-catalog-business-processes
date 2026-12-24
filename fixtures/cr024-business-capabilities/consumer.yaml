@@ -1,0 +1,20 @@
+source:
+  repository: technehub-labs/dea-catalog-business-processes
+  entity_id: processes:process-cr024-controlled-acceptance
+  type: Process
+  lifecycle_status: admitted
+  metadata:
+    established_by: CR-024-controlled-acceptance-fixture
+    change_history:
+      - cr: CR-024-controlled-acceptance-fixture
+        date: '2026-12-24'
+relationships:
+  - relationship_type: realizes
+    target: capabilities:capability-customer-management-f3n8wb
+    identity_scope: dea-catalog-business-capabilities
+    catalog_ref:
+      catalog: urn:opendea:catalog:business-capabilities
+      pinned_version: git-079b5a1a2b5cb9b02b9c6e203e1d500cf2243478
+      entity_id: capabilities:capability-customer-management-f3n8wb
+      lifecycle_status: active
+      role: capability
