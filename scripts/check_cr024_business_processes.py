@@ -88,19 +88,32 @@ def audit(root: Path) -> dict:
             counts["realizes_relationships"] += 1
             target = relationship.get("target")
             scope = relationship.get("identity_scope")
+            catalog_ref = relationship.get("catalog_ref")
+
+            # Existing catalogue records predate the CR-024 relationship
+            # envelope and may use target_id rather than target. Preserve
+            # those source records as legacy/unqualified evidence; do not
+            # silently migrate them or count them as production adoption.
+            if catalog_ref is None:
+                if scope != TARGET_SCOPE:
+                    errors.append(f"{rel}: legacy realizes identity_scope must be {TARGET_SCOPE}")
+                    continue
+                legacy_target = target if isinstance(target, str) and target.strip() else relationship.get("target_id")
+                if not isinstance(legacy_target, str) or not legacy_target.strip():
+                    errors.append(f"{rel}: legacy realizes relationship requires target or target_id")
+                    continue
+                counts["legacy_unqualified_relationships"] += 1
+                legacy.append({"source": rel, "source_id": entity_id, "target": legacy_target,
+                               "representation": "target" if target else "target_id",
+                               "lifecycle_status": lifecycle,
+                               "reason": "legacy relationship representation has no CR-024 catalog_ref envelope"})
+                continue
+
             if not isinstance(target, str) or not target.strip():
-                errors.append(f"{rel}: realizes relationship requires target")
+                errors.append(f"{rel}: CR-024 realizes relationship requires target")
                 continue
             if scope != TARGET_SCOPE:
                 errors.append(f"{rel}: realizes identity_scope must be {TARGET_SCOPE}")
-                continue
-
-            catalog_ref = relationship.get("catalog_ref")
-            if catalog_ref is None:
-                counts["legacy_unqualified_relationships"] += 1
-                legacy.append({"source": rel, "source_id": entity_id, "target": target,
-                               "lifecycle_status": lifecycle,
-                               "reason": "relationship has no CR-024 catalog_ref envelope"})
                 continue
 
             if not isinstance(catalog_ref, dict) or set(catalog_ref) != CATALOG_REF_KEYS:
