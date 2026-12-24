@@ -1,0 +1,91 @@
+name: CR-024 Business Processes consumer validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "entities/v1-alpha/**"
+      - "governance/cr-024/**"
+      - "fixtures/cr024-business-capabilities/**"
+      - "scripts/check_cr024_business_processes.py"
+      - ".github/workflows/validate-cr-024.yml"
+  push:
+    branches: [main]
+    paths:
+      - "entities/v1-alpha/**"
+      - "governance/cr-024/**"
+      - "fixtures/cr024-business-capabilities/**"
+      - "scripts/check_cr024_business_processes.py"
+      - ".github/workflows/validate-cr-024.yml"
+
+jobs:
+  cr-024:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out immutable central CR-024 validator toolchain
+        uses: actions/checkout@v4
+        with:
+          repository: technehub-labs/dea-governance
+          ref: 7f12849d7deec573b4edee3813e9b9950983b247
+          path: .governance
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validator dependencies
+        run: python -m pip install pyyaml
+      - name: Validate owner-confirmed target pin manifest
+        run: |
+          python .governance/registers/validate_catalog_reference_pins.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml \
+            --portfolio .governance/registers/catalog-portfolio.yaml \
+            --adoption .governance/registers/catalog-reference-adoption.yaml
+      - name: Prepare exact historical and current Business Capabilities snapshots
+        run: |
+          python .governance/registers/prepare_catalog_snapshots.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml
+      - name: Audit owner-confirmed canonical L2 source population and relationship boundary
+        run: |
+          python scripts/check_cr024_business_processes.py \
+            --root . --report cr024-business-processes-source-audit.json
+      - name: Scan actual canonical Business Process records
+        run: |
+          python .governance/registers/check_cross_catalog_refs.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml \
+            --consumer-root entities/v1-alpha \
+            --report cr024-business-processes-consumer-report.json
+      - name: Validate controlled active-target acceptance fixture
+        run: |
+          python .governance/registers/check_cross_catalog_refs.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml \
+            --consumer-root fixtures/cr024-business-capabilities \
+            --report cr024-business-capabilities-fixture-report.json
+          python - <<'PY'
+          import json
+          report = json.load(open("cr024-business-capabilities-fixture-report.json", encoding="utf-8"))
+          summary = report["summary"]
+          print(json.dumps(summary, indent=2, sort_keys=True))
+          if summary["references"] != 1 or summary["findings"] or summary["errors"] or summary["warnings"]:
+              raise SystemExit("Controlled active-target fixture did not pass exactly one clean reference")
+          PY
+      - name: Enforce clean production scan and source audit
+        run: |
+          python - <<'PY'
+          import json
+          report = json.load(open("cr024-business-processes-consumer-report.json", encoding="utf-8"))
+          print(json.dumps(report["summary"], indent=2, sort_keys=True))
+          if report["summary"]["errors"]:
+              raise SystemExit("CR-024 production consumer scan has errors")
+          audit = json.load(open("cr024-business-processes-source-audit.json", encoding="utf-8"))
+          if audit["result"] != "passed":
+              raise SystemExit("CR-024 Business Processes source audit failed")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cr024-business-processes-consumer-acceptance
+          path: |
+            cr024-business-processes-source-audit.json
+            cr024-business-processes-consumer-report.json
+            cr024-business-capabilities-fixture-report.json
+          if-no-files-found: error
