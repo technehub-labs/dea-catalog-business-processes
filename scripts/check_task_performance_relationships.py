@@ -134,7 +134,7 @@ def verify_reference_pins() -> tuple[dict[str, dict[str, Any]], dict[str, dict[s
     if metamodel_pin.get("commit") != "184912d2a083cadc4f0e6acd18b10097cf5435f5":
         raise ValueError("Metamodel pin is not the merged CR-MET-026 contract commit")
     raw = VENDORED_RELATIONSHIP_SCHEMA.read_bytes()
-    git_blob = hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    git_blob = hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
     if git_blob != metamodel_pin.get("upstream_git_blob_sha"):
         raise ValueError("Vendored relationship-instance schema does not match its upstream Git blob pin")
     actors = load_snapshot(ACTOR_SNAPSHOT, actors_pin["repository"], actors_pin["commit"], actors_pin["record_count"])
