@@ -8,6 +8,7 @@ AI agent is named, the metamodel's verification_status requirement applies.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -17,13 +18,17 @@ ROOT = Path(__file__).resolve().parent.parent
 TASKS = ROOT / "entities" / "v1-alpha"
 ACTOR_SNAPSHOT = ROOT / "snapshots" / "task-performance" / "actors.json"
 ROLE_SNAPSHOT = ROOT / "snapshots" / "task-performance" / "roles.json"
+PINS_PATH = ROOT / "governance" / "task-performance-reference-pins.json"
+VENDORED_RELATIONSHIP_SCHEMA = ROOT / "schemas" / "relationships" / "relationship-instance.json"
 ALLOWED_STATUS = {"proposed", "planned", "active", "deprecated", "retired"}
 
 
-def load_snapshot(path: Path, expected_repo: str) -> dict[str, dict[str, Any]]:
+def load_snapshot(path: Path, expected_repo: str, expected_commit: str | None = None, expected_count: int | None = None) -> dict[str, dict[str, Any]]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     if payload.get("source_repository") != expected_repo:
         raise ValueError(f"{path}: unexpected source_repository")
+    if expected_commit and payload.get("source_commit") != expected_commit:
+        raise ValueError(f"{path}: source_commit does not match the committed reference pin")
     records = payload.get("records")
     if not isinstance(records, list):
         raise ValueError(f"{path}: records must be an array")
@@ -34,6 +39,8 @@ def load_snapshot(path: Path, expected_repo: str) -> dict[str, dict[str, Any]]:
         if item["id"] in result:
             raise ValueError(f"{path}: duplicate id {item['id']}")
         result[item["id"]] = item
+    if expected_count is not None and len(result) != expected_count:
+        raise ValueError(f"{path}: expected {expected_count} records, found {len(result)}")
     return result
 
 
@@ -119,6 +126,22 @@ def evaluate(records, actors, roles):
     return findings, relationship_count
 
 
+def verify_reference_pins() -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
+    pins = json.loads(PINS_PATH.read_text(encoding="utf-8"))
+    actors_pin = pins["actors"]
+    roles_pin = pins["roles"]
+    metamodel_pin = pins["metamodel"]
+    if metamodel_pin.get("commit") != "184912d2a083cadc4f0e6acd18b10097cf5435f5":
+        raise ValueError("Metamodel pin is not the merged CR-MET-026 contract commit")
+    raw = VENDORED_RELATIONSHIP_SCHEMA.read_bytes()
+    git_blob = hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\\0" + raw).hexdigest()
+    if git_blob != metamodel_pin.get("upstream_git_blob_sha"):
+        raise ValueError("Vendored relationship-instance schema does not match its upstream Git blob pin")
+    actors = load_snapshot(ACTOR_SNAPSHOT, actors_pin["repository"], actors_pin["commit"], actors_pin["record_count"])
+    roles = load_snapshot(ROLE_SNAPSHOT, roles_pin["repository"], roles_pin["commit"], roles_pin["record_count"])
+    return actors, roles
+
+
 def self_test() -> int:
     actors = {"actors:actor-test": {"id": "actors:actor-test", "type": "Actor", "lifecycle_status": "active"}}
     roles = {"roles:role-test": {"id": "roles:role-test", "lifecycle_status": "active"}}
@@ -147,8 +170,7 @@ def self_test() -> int:
 def main() -> int:
     if "--self-test" in sys.argv:
         return self_test()
-    actors = load_snapshot(ACTOR_SNAPSHOT, "technehub-labs/dea-catalog-actors")
-    roles = load_snapshot(ROLE_SNAPSHOT, "technehub-labs/dea-catalog-roles")
+    actors, roles = verify_reference_pins()
     records = list(iter_tasks())
     findings, count = evaluate(records, actors, roles)
     print(f"Task performance relationship qualification: {'CONFORMANT' if not findings else 'NON-CONFORMANT'}")
