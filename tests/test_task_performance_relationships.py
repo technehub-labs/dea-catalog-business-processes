@@ -17,8 +17,7 @@ SPEC.loader.exec_module(module)
 
 
 def test_pinned_snapshots_are_complete_and_namespaced():
-    actors = module.load_snapshot(ROOT / "snapshots/task-performance/actors.json", "technehub-labs/dea-catalog-actors")
-    roles = module.load_snapshot(ROOT / "snapshots/task-performance/roles.json", "technehub-labs/dea-catalog-roles")
+    actors, roles = module.verify_reference_pins()
     assert len(actors) == 9
     assert len(roles) == 1252
     assert all(key.startswith("actors:actor-") for key in actors)
@@ -56,3 +55,12 @@ def test_active_relationship_requires_active_task_and_source():
     rel = {"relationship_type": "performs", "source_id": "actors:actor-test", "target_id": task["id"], "status": "active"}
     actors = {"actors:actor-test": {"type": "Actor", "lifecycle_status": "active"}}
     assert any("active Task endpoint" in f for f in module.validate_relationship(task, rel, actors, {}))
+
+def test_task_schema_embeds_the_vendored_metamodel_relationship_contract():
+    task_schema = json.loads((ROOT / "schemas/entities/task.schema.json").read_text(encoding="utf-8"))
+    vendored = json.loads((ROOT / "schemas/relationships/relationship-instance.json").read_text(encoding="utf-8"))
+    for key in ("$schema", "$id", "metamodel_version"):
+        vendored.pop(key, None)
+    assert task_schema["definitions"]["relationshipInstance"] == vendored
+    pins = json.loads((ROOT / "governance/task-performance-reference-pins.json").read_text(encoding="utf-8"))
+    assert pins["metamodel"]["commit"] == "184912d2a083cadc4f0e6acd18b10097cf5435f5"
