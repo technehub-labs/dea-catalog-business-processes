@@ -5,8 +5,9 @@
     "repository": "technehub-labs/dea-metamodel",
     "commit": "184912d2a083cadc4f0e6acd18b10097cf5435f5",
     "path": "schemas/relationships/relationship-instance.json",
-    "sha256_git_blob": "2b1c6d6a97553fee903cc2e1e27bd53223dc6e02",
-    "metamodel_version": "1.0.0"
+    "metamodel_version": "1.0.0",
+    "upstream_git_blob_sha": "2b1c6d6a97553fee903cc2e1e27bd53223dc6e02",
+    "vendor_path": "schemas/relationships/relationship-instance.json"
   },
   "actors": {
     "repository": "technehub-labs/dea-catalog-actors",
