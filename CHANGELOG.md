@@ -6,6 +6,11 @@ All notable changes to this repository are documented here. Format follows
 
 ## [Unreleased]
 
+### CR-BP-246: Task Performance Relationship Adoption
+
+Adopts the ratified CR-MET-026 `dea:performs` relationship for Task targets. Adds canonical relationship-instance schema support, immutable Actor/Role catalogue snapshots, Task performer referential-integrity validation, authoring guidance and positive/negative conformance tests. Existing Task records and all ValueStream stage performer declarations remain unchanged. Provenance remains optional under the metamodel decision.
+
+
 ### CR-BP-237: Metaframework Toolchain Pin v2.6.0 -> v2.7.0 (CST-017 Adoption)
 
 The CI checkout of `dea-metaframework` moves v2.6.0 -> v2.7.0, so the cross-repo conformance suite step (the final CI step, `--strict`) picks up **CST-017**: no directory in this repo may hold 800 or more tracked entries (entity-storage-layout §4 shard trigger; GitHub truncates listings at 1,000). This repo is the first adopter of the new invariant; its worst directory today is `change-requests/` at 194 flat CR files (a watch-tier entry for the org-level weekly audit, dea-governance CR-019; R5), far under the trigger. Header comment updated to CST-001..CST-017. No record, gate, or layout changes; the suite passes unchanged (verified locally: CST-001..CST-017 all pass at the v2.7.0 suite, worst directory 194).
