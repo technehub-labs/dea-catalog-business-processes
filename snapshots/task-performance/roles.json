@@ -1,0 +1,7519 @@
+{
+  "snapshot_version": "1.0.0",
+  "source_repository": "technehub-labs/dea-catalog-roles",
+  "source_commit": "e4c56e867526423ff949a375b53b37e3ff1be850",
+  "records": [
+    {
+      "id": "roles:role-enterprise-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-solution-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-domain-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-community-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-security-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-architecture-board-member",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-process-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-center-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-service-assurance-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-api-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-application-portfolio",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-automation-rpa",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-cloud-infrastructure",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-cybersecurity-operations",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-data-engineering",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-data-governance",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-developer-experience",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-digital-workplace",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-edge-iot-solutions",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-end-user-computing",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-enterprise-architecture",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-it-service-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-it-vendor-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-identity-access-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-machine-learning-systems",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-middleware-platforms",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-mobile-engineering",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-network-operations-centre",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-observability",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-open-source-programs",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-platform-engineering",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-product-security",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-quantum-computing-initiatives",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-site-reliability",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-software-engineering",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-storage-backup",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-systems-integration",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-technology-incubation",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-technology-risk",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assurance-analytics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assurance-technology-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-data-analytics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-methodology-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-reporting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-compliance-testing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-continuous-auditing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-control-self-assessment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-engagement-quality-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-external-audit-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-attestation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-forensic-accounting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fraud-examinations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-governance-reviews-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-audit-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-internal-audit-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-internal-controls-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-investigations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-model-validation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-operational-reviews-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-performance-auditing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-process-auditing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-assurance-reviews-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-examinations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-risk-assessment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sustainability-assurance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tax-audit-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-third-party-risk-reviews-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-vendor-audit-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assurance-analytics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assurance-technology-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-data-analytics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-methodology-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audit-reporting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-compliance-testing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-continuous-auditing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-control-self-assessment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-engagement-quality-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-external-audit-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-attestation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-forensic-accounting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fraud-examinations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-governance-reviews-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-audit-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-internal-audit-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-internal-controls-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-investigations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-model-validation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-operational-reviews-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-performance-auditing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-process-auditing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-assurance-reviews-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-examinations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-risk-assessment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sustainability-assurance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tax-audit-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-third-party-risk-reviews-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-vendor-audit-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-administrative-justice-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-competition-law-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-consumer-protection-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-corporate-counsel-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-court-administration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-protection-privacy-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-employment-law-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-regulation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-environmental-law-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ethics-conduct-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-regulation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-governance-board-affairs-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-health-regulation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-insolvency-restructuring-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-intellectual-property-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legal-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legal-research-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legislative-monitoring-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-licensing-permits-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-litigation-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-notary-registries-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-policy-drafting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-public-prosecution-liaison-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-affairs-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sanctions-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-standard-setting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tax-law-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telecom-regulation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-trade-compliance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-administrative-justice-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-competition-law-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-consumer-protection-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-corporate-counsel-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-court-administration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-protection-privacy-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-employment-law-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-regulation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-environmental-law-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ethics-conduct-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-regulation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-governance-board-affairs-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-health-regulation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-insolvency-restructuring-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-intellectual-property-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legal-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legal-research-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-legislative-monitoring-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-licensing-permits-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-litigation-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-notary-registries-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-policy-drafting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-public-prosecution-liaison-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-affairs-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sanctions-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-standard-setting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tax-law-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telecom-regulation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-trade-compliance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-advisory-quality-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-alumni-networks-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-business-transformation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-change-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-client-relationship-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-consulting-enablement-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-experience-design-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-analytics-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-deal-advisory-m-a-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-executive-search-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-finance-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-human-capital-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interim-leadership-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-knowledge-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-learning-development-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-managed-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-management-consulting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-operational-excellence-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-organisation-design-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-practice-development-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pricing-rate-cards-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-proposal-bid-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-risk-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-staffing-deployment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-strategy-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sustainability-consulting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-acquisition-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-advisory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-thought-leadership-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-advisory-quality-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-alumni-networks-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-business-transformation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-change-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-client-relationship-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-consulting-enablement-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-experience-design-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-analytics-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-deal-advisory-m-a-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-executive-search-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-finance-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-human-capital-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interim-leadership-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-knowledge-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-learning-development-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-managed-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-management-consulting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-operational-excellence-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-organisation-design-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-practice-development-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pricing-rate-cards-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-proposal-bid-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-risk-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-staffing-deployment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-strategy-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-sustainability-consulting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-acquisition-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-advisory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-thought-leadership-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-animation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-awards-campaigns-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-casting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-celebrity-brand-partnerships-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-character-design-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-content-creation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fan-engagement-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-festival-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-film-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-game-development-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-immersive-experiences-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-live-events-touring-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-location-scouting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-merchandising-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-music-publishing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-post-production-sound-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-finance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-script-development-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-stage-design-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-streaming-content-acquisition-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-stunt-coordination-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-recruitment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-television-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-theatre-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-theme-park-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-touring-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-venue-programming-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-visual-effects-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-wardrobe-costuming-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-animation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-awards-campaigns-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-casting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-celebrity-brand-partnerships-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-character-design-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-content-creation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fan-engagement-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-festival-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-film-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-game-development-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-immersive-experiences-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-live-events-touring-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-location-scouting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-merchandising-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-music-publishing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-post-production-sound-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-finance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-script-development-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-stage-design-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-streaming-content-acquisition-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-stunt-coordination-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-talent-recruitment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-television-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-theatre-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-theme-park-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-touring-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-venue-programming-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-visual-effects-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-wardrobe-costuming-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-advertising-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audience-analytics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audience-development-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-brand-partnerships-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-broadcast-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-compliance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-localization-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-rights-licensing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-creator-partnerships-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-asset-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-editorial-standards-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-gaming-content-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interactive-media-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-live-event-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-media-archive-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-media-supply-chain-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-metadata-cataloguing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-newsroom-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ott-distribution-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-photojournalism-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-podcast-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-post-production-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-print-publishing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-programme-scheduling-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-social-media-publishing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-studios-facilities-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-subscriber-growth-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-transcription-captioning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-video-streaming-platforms-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-advertising-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audience-analytics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-audience-development-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-brand-partnerships-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-broadcast-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-compliance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-localization-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-content-rights-licensing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-creator-partnerships-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-asset-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-editorial-standards-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-gaming-content-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interactive-media-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-live-event-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-media-archive-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-media-supply-chain-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-metadata-cataloguing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-newsroom-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ott-distribution-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-photojournalism-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-podcast-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-post-production-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-print-publishing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-programme-scheduling-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-social-media-publishing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-studios-facilities-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-subscriber-growth-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-transcription-captioning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-video-streaming-platforms-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-aml-sanctions-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-asset-servicing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-capital-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-card-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clearing-house-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-core-banking-systems-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-corporate-lending-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-credit-risk-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-custody-settlement-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-kyc-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-banking-channels-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-accounting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-crime-compliance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fraud-risk-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fund-administration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-insurance-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-investor-relations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-islamic-finance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-liquidity-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-loan-origination-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-market-risk-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mortgage-servicing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-banking-apis-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-payment-processing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pension-administration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-reporting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-retail-banking-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-trade-finance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-treasury-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-wealth-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-aml-sanctions-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-asset-servicing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-capital-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-card-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clearing-house-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-core-banking-systems-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-corporate-lending-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-credit-risk-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-custody-settlement-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-kyc-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-banking-channels-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-accounting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-crime-compliance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fraud-risk-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fund-administration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-insurance-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-investor-relations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-islamic-finance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-liquidity-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-loan-origination-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-market-risk-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mortgage-servicing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-banking-apis-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-payment-processing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pension-administration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-reporting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-retail-banking-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-trade-finance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-treasury-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-wealth-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-closure-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-coal-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-community-engagement-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-mining-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-copper-concentration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-drill-blast-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-power-supply-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-environmental-compliance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-exploration-geology-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-exploration-drilling-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-geotechnical-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-gold-processing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-haulage-fleet-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-iron-ore-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-metallurgy-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-automation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-surveying-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-ventilation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mineral-processing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-occupational-health-safety-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ore-extraction-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-permitting-tenements-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-processing-plant-maintenance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rare-earth-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-resource-modelling-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-rehabilitation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tailings-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-water-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-closure-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-coal-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-community-engagement-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-mining-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-copper-concentration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-drill-blast-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-power-supply-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-environmental-compliance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-exploration-geology-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-exploration-drilling-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-geotechnical-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-gold-processing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-haulage-fleet-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-iron-ore-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-metallurgy-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-automation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-surveying-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mine-ventilation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mineral-processing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-occupational-health-safety-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ore-extraction-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-permitting-tenements-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-processing-plant-maintenance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rare-earth-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-resource-modelling-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-rehabilitation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tailings-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-water-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-airport-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-aviation-safety-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cold-chain-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customs-border-clearance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-delivery-partner-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-driver-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fleet-maintenance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fleet-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-freight-forwarding-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fuel-energy-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-hazardous-goods-transport-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-last-mile-delivery-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-logistics-networks-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-maritime-crewing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobility-as-a-service-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-parcel-sorting-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-passenger-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-port-terminal-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rail-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rail-signalling-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-reverse-logistics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-route-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-visibility-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-track-infrastructure-maintenance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-traffic-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-transport-security-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-urban-mobility-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-warehouse-automation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-warehouse-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-airport-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-aviation-safety-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cold-chain-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customs-border-clearance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-delivery-partner-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-driver-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fleet-maintenance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fleet-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-freight-forwarding-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fuel-energy-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-hazardous-goods-transport-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-last-mile-delivery-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-logistics-networks-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-maritime-crewing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobility-as-a-service-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-parcel-sorting-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-passenger-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-port-terminal-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rail-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rail-signalling-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-reverse-logistics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-route-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-visibility-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-track-infrastructure-maintenance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-traffic-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-transport-security-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-urban-mobility-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-warehouse-automation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-warehouse-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-additive-manufacturing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assembly-lines-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cnc-machining-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-capacity-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-manufacturing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ehs-sustainability-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-factory-automation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-industrial-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-injection-moulding-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-lean-manufacturing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-manufacturing-data-systems-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-new-product-introduction-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-packaging-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-paint-surface-treatment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-plant-maintenance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-plant-utilities-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-procurement-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-industrialization-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-traceability-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-control-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-robotics-integration-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-scrap-rework-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supplier-quality-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tooling-fixtures-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-welding-fabrication-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-workforce-scheduling-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-additive-manufacturing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-assembly-lines-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cnc-machining-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-capacity-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-contract-manufacturing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ehs-sustainability-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-energy-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-factory-automation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-industrial-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-injection-moulding-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-lean-manufacturing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-manufacturing-data-systems-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-new-product-introduction-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-packaging-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-paint-surface-treatment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-plant-maintenance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-plant-utilities-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-procurement-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-industrialization-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-traceability-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-production-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-control-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-robotics-integration-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-scrap-rework-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supplier-quality-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-supply-chain-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-tooling-fixtures-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-welding-fabrication-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-workforce-scheduling-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-biomedical-engineering-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-blood-bank-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-care-coordination-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-governance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-informatics-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-trials-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-community-health-outreach-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-diagnostic-imaging-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-emergency-care-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-genomics-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-healthcare-revenue-cycle-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-home-care-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-infection-prevention-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-laboratory-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-coding-billing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-staff-credentialing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-supply-chain-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mental-health-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-nursing-workforce-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-access-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-experience-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-safety-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pharmacy-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-population-health-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-primary-care-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-affairs-medical-devices-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rehabilitation-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-surgical-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telehealth-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-biomedical-engineering-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-blood-bank-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-care-coordination-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-governance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-informatics-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-trials-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-community-health-outreach-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-diagnostic-imaging-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-emergency-care-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-genomics-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-healthcare-revenue-cycle-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-home-care-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-infection-prevention-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-laboratory-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-coding-billing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-staff-credentialing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-medical-supply-chain-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mental-health-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-nursing-workforce-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-access-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-experience-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-safety-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-pharmacy-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-population-health-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-primary-care-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-affairs-medical-devices-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rehabilitation-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-surgical-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telehealth-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-5g-core-network-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-bss-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cell-site-deployment-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-charging-billing-mediation-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-field-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-computing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ftth-rollout-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fibre-transport-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fixed-wireless-access-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interconnect-roaming-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-microwave-backhaul-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-core-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-inventory-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-planning-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-security-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-slicing-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-virtualization-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-number-portability-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-oss-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-private-networks-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-of-service-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rf-spectrum-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-radio-access-network-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-satellite-services-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-service-assurance-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-submarine-cable-systems-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-subscriber-data-management-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telco-cloud-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-5g-core-network-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-bss-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cell-site-deployment-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-charging-billing-mediation-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-customer-field-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-computing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-ftth-rollout-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fibre-transport-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-fixed-wireless-access-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interconnect-roaming-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-microwave-backhaul-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-core-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-inventory-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-planning-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-security-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-slicing-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-virtualization-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-number-portability-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-oss-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-private-networks-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quality-of-service-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-rf-spectrum-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-radio-access-network-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-satellite-services-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-service-assurance-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-submarine-cable-systems-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-subscriber-data-management-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-telco-cloud-compliance-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-assurance-analytics",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-assurance-technology",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-audit-data-analytics",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-audit-methodology",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-audit-planning",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-audit-reporting",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-compliance-testing",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-continuous-auditing",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-control-self-assessment",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-engagement-quality",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-external-audit",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-financial-attestation",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-forensic-accounting",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-fraud-examinations",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-governance-reviews",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-it-audit",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-internal-audit",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-internal-controls",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-investigations",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-model-validation",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-operational-reviews",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-performance-auditing",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-process-auditing",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-quality-assurance-reviews",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-regulatory-examinations",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-risk-assessment",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-sustainability-assurance",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-tax-audit",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-third-party-risk-reviews",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-vendor-audit",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-advisory-quality",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-alumni-networks",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-business-transformation",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-change-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-client-relationship-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-consulting-enablement",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-customer-experience-design",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-data-analytics-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-deal-advisory-m-a",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-executive-search",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-finance-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-human-capital-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-interim-leadership",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-knowledge-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-learning-development",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-managed-services",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-management-consulting",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-operational-excellence",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-organisation-design",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-practice-development",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-pricing-rate-cards",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-proposal-bid-management",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-risk-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-staffing-deployment",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-strategy-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-supply-chain-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-sustainability-consulting",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-talent-acquisition",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-technology-advisory",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-head-of-thought-leadership",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-administrator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-architect",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-coach",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-consultant",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-developer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-operations-coordinator",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-planner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-open-source-programs-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-platform-engineering-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-product-security-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-quantum-computing-initiatives-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-site-reliability-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-software-engineering-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-storage-backup-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-systems-integration-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-incubation-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-technology-risk-product-owner",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-api-management-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-application-portfolio-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-automation-rpa-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cloud-infrastructure-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-cybersecurity-operations-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-engineering-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-governance-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-developer-experience-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-digital-workplace-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-edge-iot-solutions-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-end-user-computing-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-enterprise-architecture-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-service-management-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-it-vendor-management-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-identity-access-management-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-machine-learning-systems-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-middleware-platforms-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-mobile-engineering-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-operations-centre-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-observability-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-interconnect-and-wholesale-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-regulatory-compliance-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-service-provisioning-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-network-planning-engineer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-credit-risk-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-financial-crime-compliance-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-payments-operations-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-treasury-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-relationship-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-internal-auditor",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-governance-lead",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-health-information-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-claims-operations-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-clinical-informaticist",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-patient-experience-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-population-health-program-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-policy-analyst",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-citizen-services-operations-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-procurement-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-public-finance-manager",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-service-designer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    },
+    {
+      "id": "roles:role-data-protection-officer",
+      "lifecycle_status": "active",
+      "type": null,
+      "state": null
+    }
+  ]
+}
