@@ -178,6 +178,13 @@ jobs:
           print(f"Validation PASS ({len(files)} entries; per-file schema dispatch)")
           PY
 
+      - name: Qualify canonical Task performance relationships (CR-BP-246)
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          python scripts/check_task_performance_relationships.py --self-test
+          python scripts/check_task_performance_relationships.py
+          python -m pytest -q tests/test_task_performance_relationships.py
+
       - name: Run ECF conformance gate (CR-ECF-CG-004)
         if: steps.check.outputs.skip != 'true'
         run: python scripts/check_ecf_conformance.py
