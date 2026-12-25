@@ -1,6 +1,9 @@
 # CR-BP-246: Task Performance Relationship Adoption
 
-**Status**: Proposed (implementation in PR; pending review and merge)  
+**Status**: Proposed  
+**Layer**: Cross-cutting  
+**Owner**: Emmanuel A. Otchere  
+**Type**: Canonical relationship adoption and referential-integrity qualification  
 **Authority**: CR-MET-026, merged in `dea-metamodel` PR #238 (merge commit `184912d2a083cadc4f0e6acd18b10097cf5435f5`)  
 **Scope**: Business Processes catalogue Task (L4) schema, authoring contract and referential-integrity qualification.
 
