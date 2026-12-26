@@ -2,7 +2,7 @@
 
 **Status**: Proposed
 **Admission authority**: no
-**Layer**: L2 Business Process; cross-cutting lifecycle and reference governance
+**Layer**: Cross-cutting
 **Owner**: Emmanuel A. Otchere
 **Date**: 2026-12-25
 **Depends on**: CR-BP-34c (legacy lifecycle validator); CR-BP-115 (admission-authority marker); CR-BP-122..125 (Entity System); CR-BP-238 (canonical inventory and lifecycle reconciliation); CR-024 Business Processes consumer declaration (dea-governance register)
