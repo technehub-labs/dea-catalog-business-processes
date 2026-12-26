@@ -15,7 +15,7 @@ The discipline covers:
 
 ## 2. The canonical relationship types
 
-The catalog instantiates 4 canonical relationship types from the metamodel. The types are the only approved forms; a new type is added by amending this spec (per EGV-006: "A repository SHALL NOT introduce a competing definition of a canonical relationship without an approved normative change").
+The catalog instantiates the canonical relationship types admitted by its entity profiles. The current set includes `composes`, `realizes`, `specializes` and, for Task records only, `performs`. The types are the only approved forms; a new type is added by amending this spec (per EGV-006: "A repository SHALL NOT introduce a competing definition of a canonical relationship without an approved normative change").
 
 ### RT-001: `composes` (structural composition)
 
@@ -55,11 +55,23 @@ The catalog instantiates 4 canonical relationship types from the metamodel. The 
 
 **Source rules**: CR-BP-12 (the `part-of` non-admission), DEA-ID-000 §4 (no implicit relationships). **Verification**: the entity-system umbrella gate (Stage 3-4) asserts no record carries `relationship_type: part-of` in its `relationships[]` block.
 
+### RT-005: `performs` (Actor/Role Task execution)
+
+> **Source / target constraints**: `performs` is admitted on an L4 Task record only when the source is a canonical Actor (`actors:actor-*`) or Role (`roles:role-*`) and the target is the containing Task (`processes:task-*`). The stored direction is always source-to-target: Actor/Role → Task. No inverse/back-reference is written to the Actor or Role catalogue.
+>
+> **Semantics**: the relationship asserts actual execution of the Task. It does not represent assignment, accountability, approval, consultation, ownership, stakeholder participation or resource provision. The Task's free-text `responsibility` field is not a performer reference.
+>
+> **Lifecycle**: source endpoints must be active in the pinned Actor/Role catalogue snapshots. A proposed relationship may reference a candidate Task; an active relationship requires an active Task endpoint. Relationship status remains independent of Task lifecycle.
+>
+> **Provenance**: optional, as permitted by CR-MET-026. If AI provenance names `agent_id`, `verification_status` is required by the canonical relationship-instance contract.
+
+**Source rules**: CR-MET-026 / dea-metamodel PR #238; CR-BP-246. **Verification**: `scripts/check_task_performance_relationships.py` resolves endpoint namespaces, IDs, types, lifecycle and direction against immutable pinned snapshots.
+
 ## 3. Normative rules
 
 ### RS-001 (typed-relationship vocabulary) - blocking
 
-> Every entry in a record's `relationships[]` block SHALL carry a `relationship_type` value from the canonical set: `composes`, `realizes`, `specializes`. The value `part-of` is rejected (per RT-004).
+> Every entry in a record's `relationships[]` block SHALL carry a `relationship_type` value from the canonical set: `composes`, `realizes`, `specializes`; Task records may also use `performs` under RT-005. The value `part-of` is rejected (per RT-004). Task records may additionally use `performs` only under RT-005.
 >
 > A new relationship type is added by amending this spec; the amendment is a normative change that requires an approved CR. The amendment cites the metamodel's source-of-truth and includes the source / target constraints + cardinality rules for the new type.
 
@@ -72,6 +84,7 @@ The catalog instantiates 4 canonical relationship types from the metamodel. The 
 > - `composes`: source is `ProcessGroup` or `ProcessContext`; target is `Process` or `ProcessGroup` respectively.
 > - `realizes`: source is `Process`; target is in `dea-catalog-business-capabilities` (carries `identity_scope`).
 > - `specializes`: source is `Process`; target is `Process` (more general).
+> - `performs` (Task only): source is a canonical Actor or Role; target is the containing Task. The source namespace and active lifecycle are resolved against the pinned Actors and Roles snapshots (CR-BP-246).
 >
 > A relationship entry whose source / target types do not satisfy the constraints is a NON-CONFORMANT finding.
 

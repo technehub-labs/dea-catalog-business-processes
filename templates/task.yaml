@@ -81,6 +81,26 @@ evidence:                            # Structured evidence per CR-BP-92 §13.
     # url: <https://...>
 
 # -----------------------------------------------------------------------------
+# Canonical Task performance (CR-BP-246 / CR-MET-026).
+# An optional relationship is stored on the Task with source Actor/Role and
+# target equal to this Task. Do not substitute responsibility, owner,
+# stakeholder, actor_refs or role_refs fields. Provenance remains optional.
+# -----------------------------------------------------------------------------
+
+relationships: []
+# Example only (remove the comment markers and replace IDs/evidence only when
+# independently supported and approved for this specific Task):
+# relationships:
+#   - relationship_type: performs
+#     source_id: actors:actor-<canonical-actor-id>
+#     target_id: processes:task-<this-task-id>
+#     direction: source-to-target
+#     status: proposed
+#     rationale: <why this Actor actually executes this Task>
+#     evidence: <traceable operational evidence reference>
+#     # provenance is optional under CR-MET-026.
+
+# -----------------------------------------------------------------------------
 # ECF conformance (CR-ECF-CG-004): inherits the parent Activity's
 # coordinate (which inherits the parent BP's coordinate).
 # -----------------------------------------------------------------------------

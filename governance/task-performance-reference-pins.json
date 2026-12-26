@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Immutable source pins for CR-BP-246 Task performance referential-integrity qualification.",
+  "metamodel": {
+    "repository": "technehub-labs/dea-metamodel",
+    "commit": "184912d2a083cadc4f0e6acd18b10097cf5435f5",
+    "path": "schemas/relationships/relationship-instance.json",
+    "metamodel_version": "1.0.0",
+    "upstream_git_blob_sha": "2b1c6d6a97553fee903cc2e1e27bd53223dc6e02",
+    "vendor_path": "schemas/relationships/relationship-instance.json"
+  },
+  "actors": {
+    "repository": "technehub-labs/dea-catalog-actors",
+    "commit": "357bfb5a7b0fedfb909834e8df8f4cf9dd530964",
+    "path": "CATALOG.yaml",
+    "snapshot": "snapshots/task-performance/actors.json",
+    "record_count": 9
+  },
+  "roles": {
+    "repository": "technehub-labs/dea-catalog-roles",
+    "commit": "e4c56e867526423ff949a375b53b37e3ff1be850",
+    "path": "CATALOG.yaml",
+    "snapshot": "snapshots/task-performance/roles.json",
+    "record_count": 1252
+  }
+}
