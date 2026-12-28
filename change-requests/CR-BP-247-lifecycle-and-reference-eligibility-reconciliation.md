@@ -121,6 +121,58 @@ The final source audit must reconcile to the 145-record canonical inventory and 
 6. Any lifecycle or relationship mutation is carried by a separate approved implementation CR.
 7. Positive and negative tests pass, and the resulting evidence distinguishes a clean zero-reference scan from actual production-reference adoption.
 
+## 6.1 Proposed resolution for ratification — 2026-12-28 evidence
+
+The record-level snapshot is filed at [reconciliation/cr024-business-processes-l2-evidence-inventory-2026-12-28.csv](../reconciliation/cr024-business-processes-l2-evidence-inventory-2026-12-28.csv). It is a read-only inventory of the 145 canonical L2 Process records at source commit `6c5b3df78f2c7013eedcc47c5317f57ed1d1b17a`; it does not alter canonical records.
+
+| Evidence dimension | Observed result |
+|---|---:|
+| Canonical L2 Process records | 145 |
+| Legacy `lifecycle_status: candidate` | 144 |
+| Legacy `lifecycle_status: deprecated` | 1 |
+| Legacy `lifecycle_status: admitted` | 0 |
+| Top-level `status` matches `lifecycle_status` | 145/145 |
+| `metadata.change_history[]` present | 145/145 |
+| `metadata.established_by` present | 144/145 |
+| `established_by` matches a cited, marked admission-authority CR | 119/145 |
+| At least one cited CR has `Admission authority: yes` and Accepted status | 120/145 |
+| No cited admission-authority CR | 25/145 |
+| Nested `lifecycle.status` present | 0/145 |
+| Nested `provenance.change_history[]` present | 0/145 |
+| Existing legacy `realizes` relationships | 1 |
+
+The one record without `metadata.established_by` is `processes:process-pr-operate-bbe384` (Manage Customer Relationship). It is also the source of the single legacy `realizes` assertion. The one record with `lifecycle_status: deprecated` is `processes:process-ge-conceive-e6jx6s`.
+
+### D1 — Lifecycle representation
+
+**Proposed resolution:** CR-BP-122 remains normative: the lifecycle state is represented by `lifecycle.status`. The current L2 `lifecycle_status` and duplicate top-level `status` fields are legacy compatibility fields, not an alternative implementation of LS-001. Their agreement across the 145-record snapshot does not establish conformance to the nested lifecycle contract.
+
+No mechanical mapping is permitted from legacy `candidate` to either `proposed` or `admitted`. The one legacy `deprecated` value is not automatically migrated either: the transition evidence and required lifecycle fields must be verified before a nested state can be asserted. The current Entity System implementation also has a gap: the Process profile configures the flat `lifecycle_status` path, while `_check_es_004_lifecycle` returns without evaluating a path that has no nested parent block. A follow-on implementation must explicitly reconcile the compatibility gate and the normative nested representation.
+
+### D2 — Admission authority and per-record outcomes
+
+**Proposed resolution:** historical admission-authority evidence is established only where a record's `metadata.change_history[].cr` cites a carrier CR whose header contains `Admission authority: yes` under CR-BP-115 and whose status is Accepted. The audit verified the 23 marked carrier CRs cited by this population; each is Accepted and marked `yes`.
+
+This evidence exists for 120 records. The remaining 25 records have no cited marked admission-authority CR and must remain unresolved/non-eligible until an authoritative carrier CR or other explicitly approved evidence is established. The presence of a canonical file, a non-empty change history, an `established_by` value, or a legacy `candidate` state does not replace this test.
+
+For all 145 records the inventory assigns a record-level disposition. Historical authority evidence is kept distinct from current lifecycle eligibility: none of the 145 records is currently in the CR-BP-122 `admitted` state.
+
+### D3 — CR-024 `metadata.established_by` and provenance paths
+
+**Proposed resolution:** retain `metadata.established_by` as a required source field because it is part of the owner-confirmed CR-024 declaration. Its value must identify the original establishment/admission-authority carrier CR and match the corresponding `metadata.change_history[]` entry; it must not be inferred from a later change-history entry. On this snapshot, 119 records satisfy that cross-check. Twenty-five records have an `established_by` value but no cited marked authority CR; one record has no `established_by` value.
+
+The existing `metadata.change_history[]` remains the historical source record used by CR-BP-115 and the CR-024 declaration. It is not to be copied wholesale into `provenance.change_history[]`: the historical list includes ordinary content revisions as well as admission evidence, whereas LS-005 requires provenance for each actual lifecycle transition. A future authorized transition must add its own `provenance.change_history[]` entry with the carrier CR, date and change. No historical provenance is to be fabricated, inferred or backfilled by this proposal.
+
+### D4 — Legacy `realizes` relationship
+
+**Proposed resolution:** preserve the existing source-owned assertion and its `source_id` / `target_id` identity and provenance. A read-only CR-024 adapter may project it into the consumer envelope only after the source and target independently pass lifecycle, evidence, immutable-pin and identity-scope checks. Projection must not write back to the canonical Process record or introduce a target-side back-reference.
+
+The current source is still legacy `candidate` and lacks `metadata.established_by`; therefore the existing relationship remains unqualified and must not be exposed as a production reference. The target's resolvability alone is insufficient.
+
+### Ratification boundary
+
+These are proposed resolutions and an evidence snapshot, not an admission decision. CR-BP-247 remains Proposed and carries no admission authority. Any change to entity schemas, the Entity System registry or validators, lifecycle state, provenance, or the canonical relationship requires a separate approved implementation CR. No bulk promotion or relationship migration is authorized here.
+
 ## 7. Governance status
 
 This CR remains **Proposed** until owner ratification. It carries no admission authority. Issue [#267](https://github.com/technehub-labs/dea-catalog-business-processes/issues/267) tracks the production-qualification sequence.
