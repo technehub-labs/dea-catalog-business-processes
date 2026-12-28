@@ -141,7 +141,7 @@ def build_inventory(root: Path = ENTITY_ROOT, source_commit: str | None = None) 
     }
     return {
         "inventory_version": "1.0.0",
-        "source_commit": source_commit or os.environ.get("GITHUB_SHA", "unspecified"),
+        "source_commit": source_commit or os.environ.get("TASK_INVENTORY_SOURCE_COMMIT") or os.environ.get("GITHUB_SHA", "unspecified"),
         "source_root": "entities/v1-alpha/",
         "summary": summary,
         "limitations": [
