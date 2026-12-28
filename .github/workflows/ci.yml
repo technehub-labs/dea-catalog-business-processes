@@ -185,6 +185,27 @@ jobs:
           python scripts/check_task_performance_relationships.py
           python -m pytest -q tests/test_task_performance_relationships.py
 
+      - name: Build Task performer evidence inventory (issue #271)
+        if: steps.check.outputs.skip != 'true'
+        env:
+          TASK_INVENTORY_SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          python -m pytest -q tests/test_task_performer_evidence_inventory.py
+          python scripts/build_task_performer_evidence_inventory.py \
+            --json /tmp/task-performer-evidence-inventory.json \
+            --csv /tmp/task-performer-evidence-inventory.csv
+
+      - name: Publish Task performer evidence inventory
+        if: steps.check.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: task-performer-evidence-inventory-${{ github.sha }}
+          path: |
+            /tmp/task-performer-evidence-inventory.json
+            /tmp/task-performer-evidence-inventory.csv
+          if-no-files-found: error
+          retention-days: 30
+
       - name: Run ECF conformance gate (CR-ECF-CG-004)
         if: steps.check.outputs.skip != 'true'
         run: python scripts/check_ecf_conformance.py
