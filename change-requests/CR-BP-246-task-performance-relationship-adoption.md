@@ -1,6 +1,6 @@
 # CR-BP-246: Task Performance Relationship Adoption
 
-**Status**: Proposed  
+**Status**: Implemented  
 **Layer**: Cross-cutting  
 **Owner**: Emmanuel A. Otchere  
 **Type**: Canonical relationship adoption and referential-integrity qualification  
@@ -57,7 +57,7 @@ Positive cases cover active Actor and Role endpoints. Negative cases cover unkno
 - [x] Pinned Actor and Role snapshots are recorded and consumed by the validator.
 - [x] Existing Task records remain unchanged.
 - [x] No Actor/Role back-reference or ValueStream stage actor assignment is introduced.
-- [ ] Full schema, test, conformance, generation and workflow qualification passes on the PR head.
+- [x] Full schema, focused tests, live Task qualification, conformance, generation and all merge-triggered workflows pass on `main` after merge commit `056b59c00ac4df29ec3dbf655ca020bf02e1a60d`.
 
 ## 7. References
 
