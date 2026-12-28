@@ -24,6 +24,10 @@ def test_inventory_preserves_hierarchy_and_does_not_infer_performers(tmp_path):
     write_yaml(root / "process.yaml", {
         "id": "processes:process-test", "type": "Process", "lifecycle_status": "candidate"
     })
+    # Catalogue manifests may carry an entity-like type/id but are not entity records.
+    write_yaml(root / "domain" / "manifest.yaml", {
+        "id": "processes:process-test", "type": "Process", "lifecycle_status": "candidate"
+    })
     write_yaml(root / "activity.yaml", {
         "id": "processes:activity-test", "type": "Activity",
         "belongs_to_business_process": "processes:process-test",
