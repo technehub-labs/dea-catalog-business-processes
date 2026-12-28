@@ -1,6 +1,6 @@
 # CR-BP-246: Task Performance Relationship Adoption
 
-**Status**: Implemented  
+**Status**: Accepted  
 **Layer**: Cross-cutting  
 **Owner**: Emmanuel A. Otchere  
 **Type**: Canonical relationship adoption and referential-integrity qualification  
