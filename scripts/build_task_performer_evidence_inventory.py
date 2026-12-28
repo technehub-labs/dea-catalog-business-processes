@@ -24,7 +24,7 @@ EXCLUDED_PARTS = {"research", "candidates", "retired"}
 
 def iter_entity_files(root: Path):
     for path in sorted(root.rglob("*.yaml")):
-        if EXCLUDED_PARTS.intersection(path.parts):
+        if EXCLUDED_PARTS.intersection(path.parts) or path.name == "manifest.yaml":
             continue
         yield path
 
