@@ -54,7 +54,7 @@ def classify_source(source: Any, claim: Any) -> str:
         return "parent_activity_context_not_performer_evidence"
     if source_text == "CR-BP-102" or "decomposition pattern" in claim_text or "decompose_l4.py" in claim_text:
         return "generated_decomposition_not_performer_evidence"
-    return "independent_source_requires_human_adjudication"
+    return "non_catalogue_source_requires_human_adjudication"
 
 
 def build_inventory(root: Path = ENTITY_ROOT, source_commit: str | None = None) -> dict[str, Any]:
@@ -147,7 +147,7 @@ def build_inventory(root: Path = ENTITY_ROOT, source_commit: str | None = None) 
         "limitations": [
             "This inventory is a discovery aid, not an adjudication or performer qualification.",
             "Responsibility labels, parent Activity context, generated decomposition evidence and worked examples do not establish actual execution.",
-            "Any independent-source classification requires human review of the source and its scope before a performer assertion is considered.",
+            "Non-catalogue source references require human review of their provenance and scope; their presence or E1 strength does not establish actual execution or qualify a performer assertion.",
             "No Actor or Role identifiers are inferred or generated.",
             "No Task, Activity, Process, Actor or Role lifecycle is changed.",
         ],

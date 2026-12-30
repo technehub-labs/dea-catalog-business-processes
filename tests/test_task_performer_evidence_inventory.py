@@ -69,7 +69,7 @@ def test_inventory_marks_unknown_sources_for_human_review(tmp_path):
         "evidence": [{"source": "evidence:record-1", "claim": "Operational execution log", "strength": "E1"}],
     })
     report = module.build_inventory(root)
-    assert report["records"][0]["evidence"][0]["classification"] == "independent_source_requires_human_adjudication"
+    assert report["records"][0]["evidence"][0]["classification"] == "non_catalogue_source_requires_human_adjudication"
     assert report["records"][0]["performer_disposition"] == "deferred_no_performer_assertion"
 
 
@@ -83,3 +83,20 @@ def test_inventory_rejects_malformed_yaml_and_duplicate_ids(tmp_path):
         assert "duplicate Task id" in str(exc)
     else:
         raise AssertionError("duplicate Task IDs must fail the inventory")
+
+
+def test_normative_reference_is_not_labelled_as_independent_performer_evidence(tmp_path):
+    root = tmp_path / "entities" / "v1-alpha"
+    write_yaml(root / "task.yaml", {
+        "id": "processes:task-normative-reference", "type": "Task",
+        "evidence": [{
+            "source": "UK Companies Act 2006 Part 2",
+            "claim": "Statutory formation and commencement provisions grounding the task.",
+            "strength": "E1",
+        }],
+    })
+    report = module.build_inventory(root)
+    evidence = report["records"][0]["evidence"][0]
+    assert evidence["classification"] == "non_catalogue_source_requires_human_adjudication"
+    assert report["records"][0]["performer_disposition"] == "deferred_no_performer_assertion"
+    assert "actual execution" in report["limitations"][2]
