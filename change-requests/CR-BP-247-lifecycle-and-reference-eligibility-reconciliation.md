@@ -1,6 +1,7 @@
 # CR-BP-247: Lifecycle and Cross-Catalogue Reference Eligibility Reconciliation
 
-**Status**: Proposed
+**Status**: Accepted
+**Implementation status**: Reconciliation accepted; implementation governed by CR-BP-248
 **Admission authority**: no
 **Layer**: Cross-cutting
 **Owner**: Emmanuel A. Otchere
@@ -169,11 +170,28 @@ The existing `metadata.change_history[]` remains the historical source record us
 
 The current source is still legacy `candidate` and lacks `metadata.established_by`; therefore the existing relationship remains unqualified and must not be exposed as a production reference. The target's resolvability alone is insufficient.
 
+### Owner ratification — 2026-12-29
+
+**Ratification decision:** The catalogue owner, Emmanuel A. Otchere, explicitly ratified the complete D1–D4 decision set in this CR on 2026-12-29.
+
+The ratification accepts the four resolutions exactly as stated in §6.1:
+
+- **D1:** CR-BP-122 `lifecycle.status` remains the normative lifecycle representation; legacy flat fields remain compatibility evidence only, and no mechanical `candidate` mapping is permitted.
+- **D2:** historical admission authority is evidenced only by a cited carrier CR marked `Admission authority: yes` with `Status: Accepted`; that evidence is distinct from current lifecycle eligibility.
+- **D3:** `metadata.established_by` remains required and must identify the original establishment/admission-authority carrier CR consistently with `metadata.change_history[]`; no inferred or fabricated provenance is permitted.
+- **D4:** preserve the source-owned legacy `realizes` assertion; read-only projection is permitted only after independent source/target eligibility, immutable snapshot and identity-scope checks; no writeback or target-side back-reference.
+
+**Ratification scope:** D1–D4 are accepted as the governing reconciliation decisions and implementation requirements. This does not itself approve an implementation, perform a lifecycle transition, admit a record, backfill provenance, rewrite a relationship, or qualify a production reference. Those implementation actions are separately specified in CR-BP-248 and require its own approval and implementation controls.
+
 ### Ratification boundary
 
-These are proposed resolutions and an evidence snapshot, not an admission decision. CR-BP-247 remains Proposed and carries no admission authority. Any change to entity schemas, the Entity System registry or validators, lifecycle state, provenance, or the canonical relationship requires a separate approved implementation CR. No bulk promotion or relationship migration is authorized here.
+CR-BP-247 is **Accepted** as a governance reconciliation decision. It continues to carry **no admission authority**. No entity schema, Entity System registry, validator, lifecycle state, provenance value, canonical relationship, or production reference is changed by this ratification. No bulk promotion or relationship migration is authorized here.
 
 ## 7. Governance status
 
-This CR remains **Proposed** until owner ratification. It carries no admission authority. Issue [#267](https://github.com/technehub-labs/dea-catalog-business-processes/issues/267) tracks the production-qualification sequence.
+**Status: Accepted — owner-ratified D1–D4.**  
+**Admission authority: no.**  
+**Implementation status: separate implementation CR required; see CR-BP-248.**
+
+Issue [#267](https://github.com/technehub-labs/dea-catalog-business-processes/issues/267) continues to track production qualification. Production qualification remains blocked pending the separately approved implementation and evidence gates.
 
