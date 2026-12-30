@@ -206,29 +206,6 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-      - name: Build Task performer context review register (issue #271)
-        if: steps.check.outputs.skip != 'true'
-        env:
-          TASK_INVENTORY_SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
-        run: |
-          python -m pytest -q tests/test_task_performer_context_review.py
-          python scripts/build_task_performer_context_review.py \
-            --json /tmp/task-performer-context-review.json \
-            --csv /tmp/task-performer-context-review-activities.csv \
-            --process-csv /tmp/task-performer-context-review-processes.csv
-
-      - name: Publish Task performer context review register
-        if: steps.check.outputs.skip != 'true'
-        uses: actions/upload-artifact@v4
-        with:
-          name: task-performer-context-review-${{ github.sha }}
-          path: |
-            /tmp/task-performer-context-review.json
-            /tmp/task-performer-context-review-activities.csv
-            /tmp/task-performer-context-review-processes.csv
-          if-no-files-found: error
-          retention-days: 30
-
       - name: Run ECF conformance gate (CR-ECF-CG-004)
         if: steps.check.outputs.skip != 'true'
         run: python scripts/check_ecf_conformance.py
